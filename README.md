@@ -2,10 +2,6 @@
 
 Môi trường Odoo 19 Community chạy bằng Docker Compose (PostgreSQL 15).
 
-## Thành viên
-| Họ tên | MSSV | GitHub |
-|---|---|---|
-|  |  |  |
 
 ## Cách chạy
 1. Cài Docker Desktop (Windows dùng WSL 2).
